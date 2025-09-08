@@ -1,53 +1,26 @@
-# 📋 Lista de Tareas - Semana 4
 
-Este proyecto es parte de la macroactividad **"Diseño de una Mini Aplicación Móvil con Flutter"** para la asignatura **Gestión de Interfaces**.
+# Lista de Tareas - Proyecto Final (Semana 8)
 
-## 📅 Estado del proyecto
-✅ UI estática completada (Semana 4)  
-❌ Lógica de interacción (se añadirá en Semana 5)  
-❌ Persistencia de datos (opcional Semana 7)  
+Este proyecto contiene la implementación completa de la mini aplicación para la macroactividad de 'Gestión de Interfaces'.
 
-## 🖼 Capturas
+## Qué incluye
+- Provider para gestión de estado (tasks)
+- Persistencia con SharedPreferences
+- UI con AnimatedList, SnackBar y validación de formulario
+- Pantallas: Home, Add Task, Task Details
 
+## Cómo usar
+1. Si no tienes un proyecto creado, crea uno con `flutter create lista_tareas` y reemplaza los archivos de `lib/` por los de este paquete.
+2. O extrae este ZIP dentro de una carpeta nueva y ejecuta en la raíz donde esté `pubspec.yaml`:
+   ```bash
+   flutter pub get
+   flutter run
+   ```
 
-## 📂 Estructura del proyecto
-```
-lib/
-  ├── main.dart              # Punto de entrada
-  ├── home_screen.dart       # Lista de tareas
-  ├── add_task_screen.dart   # Pantalla para añadir tarea
-  └── task_detail_screen.dart# Pantalla de detalles
-```
-
-## 🚀 Instalación y ejecución
-
-1. Clona el repositorio:
-```bash
-git clone https://github.com/TU-USUARIO/lista_tareas.git
-cd lista_tareas
-```
-
-2. Instala dependencias:
-```bash
-flutter pub get
-```
-
-3. Ejecuta la app:
-```bash
-flutter run
-```
-
-## 🛠 Tecnologías utilizadas
-- **Flutter** (UI toolkit)
-- **Dart** (lenguaje de programación)
-- **Material Design** (estilos y componentes)
-
-## 📌 Notas
-Este entregable corresponde a la **Semana 4**:  
-- Prototipo en Justinmind (3 pantallas)
-- UI estática en Flutter (sin lógica)
+## Notas
+- Este paquete contiene un `pubspec.yaml` con las dependencias necesarias.
+- Si deseas generar APK: `flutter build apk --release`
 
 ---
-✍ **Autor:** PEDRO PERALTA  
-🏫 **Instituto:** INSTITUTO SUPERIOR TECNOLOGICO ESPAÑA  
-📅 **Fecha:** 2025-08-12
+Autor: Pedro Peralta
+Fecha: 2025-09-08

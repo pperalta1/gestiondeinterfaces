@@ -1,7 +1,11 @@
+
 import 'package:flutter/material.dart';
-import 'home_screen.dart';
+import 'package:provider/provider.dart';
+import 'providers/task_provider.dart';
+import 'screens/home_screen.dart';
 
 void main() {
+  WidgetsFlutterBinding.ensureInitialized();
   runApp(const MyApp());
 }
 
@@ -10,10 +14,13 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Lista de Tareas',
-      theme: ThemeData(primarySwatch: Colors.blue),
-      home: const HomeScreen(),
+    return ChangeNotifierProvider(
+      create: (_) => TaskProvider()..loadTasks(),
+      child: MaterialApp(
+        title: 'Lista de Tareas',
+        theme: ThemeData(primarySwatch: Colors.blue),
+        home: const HomeScreen(),
+      ),
     );
   }
 }
